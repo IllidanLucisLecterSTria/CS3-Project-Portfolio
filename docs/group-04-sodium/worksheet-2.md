@@ -48,14 +48,11 @@ Determine how your identified objects interact with one another.
 
 | No. | Object 1 | Interacts | Object 2 |
 |:---:|---|---|---|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
-| 5 | | | |
-| 6 | | | |
-| 7 | | | |
-| 8 | | | |
+| 1 | Student | Submits | Incident Report |
+| 2 | Teacher| Review and Approves | Incident Report |
+| 3 | Lab Registrar | Reviews | Approved Incident Report |
+| 4 | Lab Registrar | Sends | Notification and Replacement Instruction |
+| 5 | Student | Send | Replaced Item and Lab Registrar |
 
 ---
 
