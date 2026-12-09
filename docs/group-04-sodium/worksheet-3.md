@@ -36,5 +36,6 @@ Your diagram should include:
 |  |  |
 
 #### C. Overall Design Explanation
+Our system digitizes the process of replacing broken or lost laboratory items through four classes: Student, IncidentReport, Teacher, and LabRegistrar. The Student submits an IncidentReport containing the details of the incident, such as the item, date, time, location, and students involved. The Teacher reviews and approves the report, then the LabRegistrar processes it and sends replacement instructions. After the Student returns the replacement item, the LabRegistrar accepts it and the report's status is updated. IncidentReport is the center of the design because it connects all the users and lets the system track each case, reducing the need for paper forms and face-to-face signatures.
 
-Explain briefly how your classes work together in your proposed system.
+
