@@ -48,9 +48,9 @@ Determine how your identified objects interact with one another.
 
 | No. | Object 1 | Interacts | Object 2 |
 |:---:|---|---|---|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
+| 1 |Student |Submits | Incident Report|
+| 2 |Teacher |Reviews and Approves |Incident Report |
+| 3 | Lab Registrar|Reviews |Approved Incident Report |
 | 4 | | | |
 | 5 | | | |
 | 6 | | | |
